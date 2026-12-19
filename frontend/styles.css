@@ -1,0 +1,43 @@
+:root {
+  --bg: #f5f7fb; --bg-soft: #eef2ff; --surface: #fff; --surface-2: #f8fafc;
+  --text: #182230; --muted: #5f6f81; --border: #e5eaf2;
+  --primary: #4f6df5; --primary-2: #7c5cff; --success: #1f9d65;
+  --danger: #dc4c5c; --shadow: 0 10px 30px rgba(31,41,55,.06); --radius: 18px;
+}
+.stApp { background: linear-gradient(180deg,#f8faff 0%,var(--bg) 100%); color: var(--text); }
+.block-container { padding-top: 1.5rem; padding-bottom: 2rem; max-width: 1400px; }
+[data-testid="stSidebar"] { background: linear-gradient(180deg,#fff 0%,#f7f9ff 100%); border-right: 1px solid var(--border); }
+h1,h2,h3,h4 { letter-spacing: -.02em; color: var(--text); }
+.app-header { padding: .5rem 0 1rem 0; }
+.app-header h1 { font-size: 2rem; margin-bottom: .2rem; font-weight: 700; }
+.app-header p { color: var(--muted); margin: 0; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.1rem 1.2rem; box-shadow: var(--shadow); }
+.card-title { font-size: .85rem; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; margin-bottom: .3rem; }
+.card-value { font-size: 1.8rem; font-weight: 700; line-height: 1.2; }
+.card-subtle { color: var(--muted); font-size: .9rem; margin-top: .25rem; }
+.hero { background: linear-gradient(135deg,rgba(79,109,245,.12),rgba(124,92,255,.12)); border: 1px solid #dfe6ff; border-radius: 24px; padding: 1.5rem 1.75rem; margin-bottom: 1rem; }
+.hero h2 { margin: 0 0 .35rem 0; font-size: 1.7rem; }
+.hero p { margin: 0; color: var(--muted); max-width: 800px; }
+.stButton > button, .stDownloadButton > button { border-radius: 12px; border: 1px solid var(--border); font-weight: 500; padding: .55rem .9rem; transition: all .15s ease; }
+.stButton > button[kind="primary"], .stDownloadButton > button[kind="primary"] { background: linear-gradient(135deg,var(--primary),var(--primary-2)); color: white; border: none; }
+.stButton > button:hover, .stDownloadButton > button:hover { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(79,109,245,.15); }
+.stTextInput input, .stTextArea textarea, .stSelectbox div[data-baseweb="select"] > div, .stMultiSelect div[data-baseweb="select"] > div, .stNumberInput input { border-radius: 12px !important; }
+[data-testid="stFileUploader"] section { border-radius: 16px; border: 1px dashed #c8d5ff; background: #fbfcff; }
+.source-box { background: var(--surface-2); border: 1px solid var(--border); border-radius: 14px; padding: .85rem 1rem; margin: .35rem 0; }
+.source-meta { font-size: .82rem; color: var(--primary); font-weight: 600; margin-bottom: .2rem; }
+.source-excerpt { color: var(--muted); font-size: .9rem; }
+.badge { display: inline-block; padding: .2rem .55rem; border-radius: 999px; font-size: .75rem; font-weight: 600; }
+.badge-ready { background: #e8f7f0; color: #18794e; }
+.badge-processing { background: #fff4db; color: #b45309; }
+.badge-error { background: #fdecec; color: #c03545; }
+.badge-pending { background: #eef2ff; color: #4f6df5; }
+.small-muted { color: var(--muted); font-size: .88rem; }
+.chat-user { background: #eef2ff; border: 1px solid #dbe4ff; padding: .9rem 1rem; border-radius: 16px; margin: .5rem 0; }
+.chat-assistant { background: #fff; border: 1px solid var(--border); padding: .9rem 1rem; border-radius: 16px; margin: .5rem 0; box-shadow: 0 2px 8px rgba(15,23,42,.03); }
+.fc { perspective: 1000px; min-height: 220px; }
+.fc-inner { position: relative; width: 100%; min-height: 220px; transition: transform .6s; transform-style: preserve-3d; }
+.fc.flipped .fc-inner { transform: rotateY(180deg); }
+.fc-face { position: absolute; width: 100%; min-height: 220px; backface-visibility: hidden; background: #fff; border: 1px solid var(--border); border-radius: 20px; box-shadow: var(--shadow); padding: 1.5rem; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 1.05rem; }
+.fc-back { transform: rotateY(180deg); background: linear-gradient(135deg,#f8faff,#eef2ff); }
+.fc-label { font-size: .75rem; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; margin-bottom: .5rem; }
+@media (max-width:768px) { .app-header h1 { font-size: 1.6rem; } .card-value { font-size: 1.5rem; } }
